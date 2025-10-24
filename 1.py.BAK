@@ -1,0 +1,4 @@
+def program():
+    print("Hello, world")
+
+program()
